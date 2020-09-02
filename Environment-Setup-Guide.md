@@ -6,7 +6,7 @@ a. Open a Comand Prompt terminal.
 b. Type ```git --version``` and press enter.
 c. Verify that the message printed in your terminal is similar to the one below. If you recieve a ```Command not found.``` message, the installation was not successful.
 
-![](../images/cp.jpg)
+![](images/cp.jpg)
 
 # Install Java
 
