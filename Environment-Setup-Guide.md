@@ -9,5 +9,7 @@
 ![prompt](./images/cp.JPG)
 
 # Install Java
+1. Follow the instructions [here](https://docs.oracle.com/javase/10/install/installation-jdk-and-jre-microsoft-windows-platforms.htm#JSJIG-GUID-DAF345BA-B3E7-4CF2-B87A-B6662D691840) to install the Java SDK and the JRE.
 
 # Install Android Studio
+1. Follow the instructions [here](https://developer.android.com/studio/install).
